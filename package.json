@@ -5,6 +5,7 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "start": "node src/main.ts",
     "test": "node --test"
   },
@@ -14,6 +15,7 @@
   "devDependencies": {
     "@tsconfig/bases": "1.0.23",
     "@types/node": "22.19.3",
+    "secretlint": "14.1.0",
     "typescript": "6.0.3"
   },
   "license": "MIT"
