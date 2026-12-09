@@ -5,6 +5,7 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "lint:lockfile": "lockfile-lint",
     "lint:secrets": "secretlint \"**/*\"",
     "start": "node src/main.ts",
     "test": "node --test"
@@ -15,6 +16,7 @@
   "devDependencies": {
     "@tsconfig/bases": "1.0.23",
     "@types/node": "22.19.3",
+    "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0",
     "typescript": "6.0.3"
   },
