@@ -12,11 +12,11 @@
   },
   "packageManager": "npm@11.21.3",
   "engines": {
-    "node": "22.19.0"
+    "node": "22.24.0"
   },
   "devDependencies": {
     "@tsconfig/bases": "1.0.31",
-    "@types/node": "22.19.21",
+    "@types/node": "22.20.8",
     "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0",
     "typescript": "6.0.3"
