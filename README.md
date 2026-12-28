@@ -24,6 +24,8 @@ Template for TypeScript project using Node.js v22 (ESM)
 
 Use Corepack to run the npm version pinned in `package.json`. CI uses [setup-npm](https://github.com/munierujp/setup-npm) to install the same version.
 
+Keep Node.js and `@types/node` on the same minor release. Node.js 22.20 supports npm 11 and setup-npm v2. Upgrading to npm 12 and setup-npm v3 requires Node.js 22.22.2 or later in the 22.x line.
+
 ```sh
 nvm install
 nvm use
@@ -31,4 +33,4 @@ corepack npm ci
 corepack npm test
 ```
 
-Review new dependency install scripts with `corepack npm install-scripts ls`. Deny unnecessary scripts in `allowScripts` and approve only reviewed, exact package versions.
+Review new dependency install scripts with `corepack npm approve-scripts --allow-scripts-pending`. Deny unnecessary scripts in `allowScripts` and approve only reviewed, exact package versions.
