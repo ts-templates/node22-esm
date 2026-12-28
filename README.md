@@ -30,3 +30,5 @@ nvm use
 corepack npm ci
 corepack npm test
 ```
+
+Review new dependency install scripts with `corepack npm install-scripts ls`. Deny unnecessary scripts in `allowScripts` and approve only reviewed, exact package versions.

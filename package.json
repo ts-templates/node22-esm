@@ -10,9 +10,21 @@
     "start": "node src/main.ts",
     "test": "node --test"
   },
-  "packageManager": "npm@11.21.3",
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=22.24.0 <23",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
   "engines": {
-    "node": "22.19.0"
+    "node": "22.24.0"
   },
   "devDependencies": {
     "@tsconfig/bases": "1.0.31",
