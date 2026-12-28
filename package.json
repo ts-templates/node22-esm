@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@tsconfig/bases": "1.0.31",
-    "@types/node": "22.19.21",
+    "@types/node": "22.20.8",
     "lockfile-lint": "5.1.1",
     "secretlint": "15.1.0",
     "typescript": "6.0.3"
